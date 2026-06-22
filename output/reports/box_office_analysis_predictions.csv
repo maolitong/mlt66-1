@@ -1,0 +1,5 @@
+﻿movie_name,predicted_opening_day,predicted_opening_weekend,predicted_total_box_office,prediction_confidence,lower_bound,upper_bound,prediction_method,features_used
+流浪地球3,228571428.57,640000000.0,1828571428.57,0.8833,1764571428.57,1892571428.57,pre_sales_stub,"{'pre_sales_amount': 80000000, 'pre_sales_days': 10, 'movie_type': 'blockbuster', 'pre_sales_to_opening_ratio': 0.35, 'total_to_opening_ratio': 8.0}"
+哪吒之魔童闹海,158760000.0,412776000.0,1111320000.0,0.85,1052975700.0,1169664300.0,screen_share_stub,"{'opening_screen_share': 0.28, 'total_daily_sessions': 300000, 'avg_ticket_price': 35.0, 'avg_seats_per_hall': 120, 'estimated_occupancy': 0.45, 'total_to_opening_ratio': 7.0}"
+唐人街探案4,50000000.0,135000000.0,300000000.0,0.5,180000000.0,420000000.0,quick_stub,"{'opening_day_estimate': 50000000, 'weekend_multiplier': 2.7, 'total_multiplier': 6.0}"
+满江红2,38000000.0,112000000.0,422000000.0,0.72,396680000.0,447320000.0,comparable_stub,"{'similarity_score': 0.8, 'comparable_count': 2, 'similarity_factor': 0.9}"
